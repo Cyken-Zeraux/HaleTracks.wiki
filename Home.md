@@ -52,6 +52,7 @@ new Handle:g_HTRACKS_arrayIndex;
 g_HTRACKS_array = CreateArray();
 g_HTRACKS_arrayIndex = CreateArray(1, MaxClients+1);
 
+```
 //Optimized
 new client = 6;
 new y = GetArrayCell(g_HTRACKS_arrayIndex, client);
@@ -69,7 +70,7 @@ for(new z = 0; z < size; z++) {
         //true
     }    
 }
-
+```
 
 
 
