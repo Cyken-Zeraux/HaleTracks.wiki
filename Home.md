@@ -42,3 +42,37 @@ Mercenary stats are mostly self explanatory. The damage counters under 'classdam
 
 ####Minions
 Minions are players on the hales team that are not hales. This is calculated as such, and get most of the same detection's as mercenaries.
+
+##Performance
+Using a stat tracker that slows down your server is counter productive to statistical accuracy. HaleTracks takes advantage of 'down times' of a round, being the round start and round end, to make gameplay during the round seamless. Along with this, the nature of ADT arrays are used to avoid needless iterations by updating both an Indexed array, and a 'Push' array.
+Example:
+
+new Handle:g_HTRACKS_array;
+new Handle:g_HTRACKS_arrayIndex;
+g_HTRACKS_array = CreateArray();
+g_HTRACKS_arrayIndex = CreateArray(1, MaxClients+1);
+
+//Optimized
+new client = 6;
+new y = GetArrayCell(g_HTRACKS_arrayIndex, client);
+if (y == 1) {
+    //true    
+}
+
+//Unoptimized
+new size = GetArraySize(g_HTRACKS_array);
+new client = 6;
+for(new z = 0; z < size; z++) {
+    new y = GetArrayCell(g_HTRACKS_array, z);
+    if(y == client)
+    {
+        //true
+    }    
+}
+
+
+
+
+
+
+
