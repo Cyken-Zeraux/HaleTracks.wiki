@@ -6,14 +6,14 @@ For development, please reference the [Data Breakdown](https://github.com/Cyken-
 #Operation
 
 Haletracks works in 3 states.
-### State 1 - Round Start
+## State 1 - Round Start
 HT's state will be 1 when the round first starts with the 'teamplay_round_start' or 'arena_round_start' events.
 Data is reset and defaults are set to be overwritten during the round.
 
 ####Pre-Round Drops
 A 'Drop' would be when a hale disconnects or suicides while the round is preparing. Normally FF2 will prevent a suicide, or optionally will replace a hale, but HT will independantly calculate hale spawns and drops. If the number of drops is higher than spawns, then the 'haledropped' data key will be true.
 
-###State 2 - Round Moving
+##State 2 - Round Moving
 HT's state will be 2 when the round starts to move with the 'teamplay_round_active' event. This is when players and the hale can normally move from their spawn and the battle takes place. Naturally this is where most of the data detection is activated.
 
 ####NoHale
@@ -43,8 +43,13 @@ Mercenary stats are mostly self explanatory. The damage counters under 'classdam
 ####Minions
 Minions are players on the hales team that are not hales. This is calculated as such, and get most of the same detection's as mercenaries.
 
+##State 3 - Round End
+HT's state will be 3 when the round ends with the 'arena_win_panel' event. All data is compiled into strings that fit the JSON format and is added to 
+
 ##Performance
 Using a stat tracker that slows down your server is counter productive to statistical accuracy. HaleTracks takes advantage of 'down times' of a round, being the round start and round end, to make gameplay during the round seamless. Along with this, the nature of ADT arrays are used to avoid needless iterations by updating both an Indexed array, and a 'Push' array.
+
+//TO-DO: Add benchmarks baby.
 Example:
 
 ```
