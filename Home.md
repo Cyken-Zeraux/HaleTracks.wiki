@@ -79,8 +79,9 @@ Each object in the halelist object will have a numbered key, starting from 0.
 | ffdamagecount | Overall Friendly Fire damage done by minions | 
 
 
-Example statistics output
-`{ 
+Example statistics output per round
+``` json
+ { 
 	"haletracks": {
 		"version": "1.1",
 		"hostname": "Test Futon",
@@ -182,4 +183,4 @@ Example statistics output
 			"ffdamagecount": 0 
 		}       
 	} 
-}`
+}```
