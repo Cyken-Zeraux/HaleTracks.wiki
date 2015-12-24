@@ -12,20 +12,9 @@ Data tracking is split into 4 categories, and is created per round.
 
 ##General
 
-"version": "1.1",
-		"hostname": "Test Futon",
-		"address": "74.127.175.190",
-		"map": "arena_badlands",
-		"starttime": "12-21-15 22:11:20", 
-		"endtime": "12-21-15 22:11:44", 
-		"winteam": 3,
-		"winreason": 2,
-		"bluescore": 2,
-		"redscore": 0, 
-
-
-| First Header  | Second Header |
+| Key  | Description |
 | ------------- | ------------- |
+| version  | Haletracks plugin version  |
 | hostname  | TF2 server name set by server in server.cfg  |
 | address  | External IP address of the server  |
 | map  | The map the round data was collected on  |
@@ -35,3 +24,56 @@ Data tracking is split into 4 categories, and is created per round.
 | winreason | 1 - Point was captured, 2 - All players of one team died |
 | bluescore | |
 | redscore | |
+
+##mercs
+| Key  | Description |
+| ------------- | ------------- |
+| team  | 2 - Red Team, 3 - Blue Team  |
+| startcount  | Number of mercenaries at round start, calculated when players can move.  |
+| endcount  | Number of mercenaries at round end  |
+| inroundspawns  | Number of players that spawned on the mercenary team while round is moving  |
+| deaths  | Number of mercenaries that have died while round is moving |
+| disconnects  | Number of mercenaries that have diconnected while round is moving |
+| classdamage | Object of damages per class. |
+
+##hales
+| Key  | Description |
+| ------------- | ------------- |
+| team  | 2 - Red Team, 3 - Blue Team |
+| haletitle | Title of hale chosen for round |
+| afkcount  | Number of hales that were AFK near round start |
+| suicidecount  | Number of hales that have suicided during round moving |
+| disconnectcount  | Number of hales that have disconnected during round moving |
+| botcount  | Number of hales chosen that were bots |
+| haledropped | True if any hale dropped by suicide or disconnect and were not replaced between round start, and round moving. |
+| nohale | True if the round started to move without any hales |
+| halelist | Object of hales to iterate over |
+
+####halelist
+Each object in the halelist object will have a numbered key, starting from 0.
+
+| Key  | Description |
+| ------------- | ------------- |
+| team  | 2 - Red Team, 3 - Blue Team |
+| title | NOT always the same as the parent 'haletitle', but the title for individual hales. |
+| health | The remaining health of the hale at round end |
+| maxhealth | Maximum health of the hale |
+| lives | Number of lives the hale has left, NEVER can be less than 1 |
+| maxlives | Maximum lives of the hale |
+| isafk | True if hale was AFK near round start |
+| isbot | True if hale is a bot |
+| issuicide | True if hale suicided |
+| isdisconnect | True if hale disconnected |
+
+##Minions
+
+| Key  | Description |
+| ------------- | ------------- |
+| team  | 2 - Red Team, 3 - Blue Team  |
+| startcount  | Number of minions at round start, calculated when players can move.  |
+| endcount  | Number of minions at round end  |
+| inroundspawns  | Number of players that spawned on the hale team while round is moving  |
+| deaths  | Number of minions that have died while round is moving |
+| disconnects  | Number of minions that have diconnected while round is moving |
+| damagecount | Overall damage done by minions |
+| ffdamagecount | Overall Friendly Fire damage done by minions | 
