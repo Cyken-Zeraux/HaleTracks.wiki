@@ -77,3 +77,109 @@ Each object in the halelist object will have a numbered key, starting from 0.
 | disconnects  | Number of minions that have diconnected while round is moving |
 | damagecount | Overall damage done by minions |
 | ffdamagecount | Overall Friendly Fire damage done by minions | 
+
+
+Example statistics output
+`{ 
+	"haletracks": {
+		"version": "1.1",
+		"hostname": "Test Futon",
+		"address": "74.127.175.190",
+		"map": "arena_badlands",
+		"starttime": "12-21-15 22:11:20", 
+		"endtime": "12-21-15 22:11:44", 
+		"winteam": 3,
+		"winreason": 2,
+		"bluescore": 2,
+		"redscore": 0, 
+		"mercs": { 
+			"team": "2", 
+			"startcount": "4", 
+			"endcount": "0", 
+			"inroundspawns": "0", 
+			"deaths": "4", 
+			"disconnects": "0", 
+			"classdamage": { 
+				"scout": { 
+					"damage": 0,
+					"ffdamage": 0
+				}, 
+				"soldier": { 
+					"damage": 0,
+					"ffdamage": "0"
+				},
+				"pyro": { 
+					"damage": 0,
+					"ffdamage": 0
+				},   
+				"demoman": { 
+					"damage": 0,
+					"ffdamage": 0
+				}, 
+				"heavy": { 
+					"damage": 0,
+					"ffdamage": 0
+				},
+				"engineer": { 
+					"damage": 0,
+					"ffdamage": 0
+				},   
+				"medic": { 
+					"damage": 0,
+					"ffdamage": 0
+				}, 
+				"sniper": { 
+					"damage": 0,
+					"ffdamage": 0
+				},
+				"spy": { 
+					"damage": 0,
+					"ffdamage": 0
+				 } 
+			} 
+		}, 
+		"hales": {
+			"team": 3, 
+			"haletitle": "Seeman",
+			"afkcount": 1, 
+			"suicidecount": 1, 
+			"disconnectcount": 0, 
+			"botcount": 1,  
+			"haledropped": false, 
+			"nohale": false, 
+			"halelist": {
+				"0": {
+					"title": "Seeman",
+					"health": 1798,
+					"maxhealth": 1798,
+					"lives": 1,
+					"maxlives": 1,
+					"isafk": false,
+					"isbot": false,
+					"issuicide": false,
+					"isdisconnect": false
+				},
+				"1": {
+					"title": "Seeldier",
+					"health": 0,
+					"maxhealth": 1798,
+					"lives": 1,
+					"maxlives": 1,
+					"isafk": true,
+					"isbot": true,
+					"issuicide": true,
+					"isdisconnect": false
+				}
+			}
+		},   
+		"minions": {
+			"startcount": 0,
+			"endcount": 0,
+			"inroundspawns": 0,
+			"deaths": 0,
+			"disconnects": 0,
+			"damagecount": 0,
+			"ffdamagecount": 0 
+		}       
+	} 
+}`
