@@ -41,7 +41,7 @@ List of known commands counted as suicide:
 * bot_kill
 
 ####Mercenaries
-Mercenary stats are mostly self explanatory. The damage counters under 'classdamage' are calculated by adding the damages of each class together as they happen in the 'player_hurt' event, including friendly fire. 
+Mercenary stats are mostly self explanatory. The damage counters under 'classdamage' are calculated by adding the damages of each class together as they happen in the 'player_hurt' event. 
 
 ####Minions
 Minions are players on the hales team that are not hales. This is calculated as such, and get most of the same detection's as mercenaries.
