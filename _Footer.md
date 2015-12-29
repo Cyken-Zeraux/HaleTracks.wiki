@@ -1,0 +1,1 @@
+This project is possible due to the help and inspiration from the VS Ponyville community. I would like to give a big thank you to the endless support from this communities players, especially from Raini, Simple, Sarysa, and No Name, none of which would be possible without their expertise and resources.
