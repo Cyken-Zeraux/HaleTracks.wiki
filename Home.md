@@ -83,7 +83,7 @@ for(new z = 0; z < size; z++) {
 
 
 
-Semantics
+##Semantics
 HaleTracks is in the process of complying to the Sourcemod 1.7 Transitional Syntax to ensure future compatibility and make an example for other plugins.
 
 
