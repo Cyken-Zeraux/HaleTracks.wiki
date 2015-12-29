@@ -10,6 +10,9 @@ Haletracks works in 3 states.
 HT's state will be 1 when the round first starts with the 'teamplay_round_start' or 'arena_round_start' events.
 Data is reset and defaults are set to be overwritten during the round.
 
+####Convars
+Convars are reloaded every time this state is initialized. This means that any convars changed during a round wont be active until the next round.
+
 ####Pre-Round Drops
 A 'Drop' would be when a hale disconnects or suicides while the round is preparing. Normally FF2 will prevent a suicide, or optionally will replace a hale, but HT will independantly calculate hale spawns and drops. If the number of drops is higher than spawns, then the 'haledropped' data key will be true.
 
